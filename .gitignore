@@ -33,6 +33,9 @@ yarn-error.*
 # local env files
 .env*.local
 
+# PHP database credentials (copy from backend/config.example.php)
+/backend/config.php
+
 # typescript
 *.tsbuildinfo
 
